@@ -1,8 +1,10 @@
-# Claude 全链路小白教程（中文）
+# 全网最详细的 Claude 全链路小白指南
 
-**从网络、设备、注册、订阅，到 KYC、申诉、退款：12 章、5 万字，第一次弄 Claude 的人照着做就行。**
+**5 万字、12 章：从网络、设备、注册、订阅，到 KYC、申诉、退款，一份讲完。第一次弄 Claude 的人，照着做就行。**
 
-在线阅读（推荐）：<https://linjiaqing0622-bot.github.io/claude-guide-cn/>
+先讲它到底在查什么，再讲怎么做；每一步都写了“怎么算做对了”；开头先拆掉传得最凶的七个谣言。
+
+在线阅读（推荐）：<https://linjiaqing0622-bot.github.io/claude-guide-cn/>  
 打不开网页的话，直接下载 PDF：[claude-guide-cn-v1.3.pdf](claude-guide-cn-v1.3.pdf)
 
 > 版本 v1.3 · 最后核实 2026-11-28 · 已按 2026-11-12 起生效的新使用政策核对
